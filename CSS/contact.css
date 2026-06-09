@@ -1,0 +1,68 @@
+body {
+  /* This stack uses the cleanest built-in sans-serif fonts */
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+  
+header {
+  background-color: var(--clr-primary);
+  color: var(--clr-light);
+  padding: 1rem;
+  text-align: center;
+}
+
+
+
+/* 2. Heading Styles (Inter Font) */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700; /* Bold weight */
+  line-height: 1.25;
+  color: #111111;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  letter-spacing: -0.02em; 
+}
+
+/* 3. Example Typographic Scale (Adjust sizes to fit your design) */
+h1 { font-size: 2.5rem; } 
+h2 { font-size: 2rem; }   
+h3 { font-size: 1.5rem; } 
+p {
+  margin-top: 0;
+  margin-bottom: 1.25em;
+}
+
+:root {
+  --clr-light: #f7fcfd;
+  --clr-dark: #1a1a1a;
+  --clr-primary: #868a88;
+  --clr-secondary: #00100d;
+  --clr-accent: #fbfaf5;
+
+  --foreground: var(--clr-dark);
+  --background: var(--clr-light);
+
+  --ff-title: "Playfair Display", serif;
+  --ff-body: "Assistant", sans-serif;
+}
+
+
+.darkmode {
+  --clr-light: #f7fcfd;
+  --clr-dark: #1a1a1a ;
+  /* --clr-primary: #868a88; */
+  --clr-secondary: #00100d;
+  --clr-accent: #fbfaf5;
+
+  background-color:#1a1a1a;
+  color:#f7fcfd;
+  
+
+  --foreground: var(--clr-dark);
+  --background: var(--clr-light);
+}

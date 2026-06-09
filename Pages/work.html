@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <script src="../Javascript/imageCarousel.js" defer></script>
+    <script src="../Javascript/themeEngine.js" defer></script>
+    <script src="../Javascript/work.js" defer></script>
+    <link rel="stylesheet" href="../CSS/global.css">
+</head>
+<body>
+    <header>
+        <h1>Khazamula Media</h1>
+        <div class="logo">
+            <img src="../Assets/images/Asset 1.jpg" alt="Khazamula Media logo">
+        </div>
+        <nav class="navigation">
+            <ul class="nav-list">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../Pages/work.html">Work</a></li>
+                <li><a href="../Pages/about.html">About Us</a></li>
+                <li><a href="../Pages/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="dark-mode-toggle" class="dark-mode-toggle" type="button" aria-label="Toggle dark mode">
+            <svg width="100%" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 496"><path fill="currentColor" d="M8,256C8,393,119,504,256,504S504,393,504,256,393,8,256,8,8,119,8,256ZM256,440V72a184,184,0,0,1,0,368Z" transform="translate(-8 -8)"/></svg>
+        </button>
+    </header>
+
+    <main>
+        <h1>Photography</h1>
+        <p>We are passionate about photography and we believe that every pixel tells a story. We have a wide range of experience in different genres of photography from sports, to portraits, to urban photography and more.</p>
+        <div class="PhotographyCarousel-container">
+    <div id="carousel-track"></div>
+    <div class="carousel-controls">
+        <button id="prevBtn" type="button" aria-label="Previous Slide">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512">
+                <path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/>
+            </svg>
+        </button>
+        <button id="nextBtn" type="button" aria-label="Next Slide">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 512">
+                <path d="M247.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L179.2 256 41.9 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/>
+            </svg>
+        </button>
+    </div>
+</div>
+
+        <h1>Videography</h1>
+        <p>We also like capturing your moments in a video format as we believe that every pixel tells a story.</p>
+        <p>Xihlovo xa torha is a mining documentary about acid mine drainage that serves as a commentary to showcase the relationship between mining and agriculture in how industrialization is needed but asks the question at what cost.</p>
+        <div class="Videography">
+            <div id="video-container"></div>
+        </div>
+
+        <p>Tall girl paxton is a film that is meant to essentially showcase the journey of overcoming grief and experiencing a supernatural love.</p>
+
+        <h1>Sound</h1>
+        <p>Here at Khazamula media not only do we handle photography and videography, we also tailor to your audio needs from live recording, library creation, mixing and mastering.</p>
+        <div class="SoundCarousel-container">
+            <div class="sound-track"></div>
+        </div>
+    </main>
+
+      <footer>
+    <p>&copy; 2026 Khazamula Media. All rights reserved.</p>
+    <div class="footer-links">
+        <a href="https://www.youtube.com/@KhazamulaGroup" target="_blank" rel="noopener noreferrer" class="footer-btn" aria-label="YouTube">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="footer-icon">
+                <path d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/>
+            </svg>
+        </a>
+
+        <a href="https://www.instagram.com/khazamulamedia?igsh=cWNscWQ1dnNhOGJr&utm_source=qr" target="_blank" rel="noopener noreferrer" class="footer-btn" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" class="footer-icon">
+                <path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/>
+            </svg>
+        </a>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+SoundCarousel-container .sound-track {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding: 1rem 0;
+}
+
+.sound-card {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sound-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+}
+
+.sound-card-index {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+}
+
+.sound-card h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.PhotographyCarousel-container  {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory; /* Force snapping on the x-axis */
+  scroll-behavior: smooth;
+  gap: 10px;
+  width: 100%;
+  height: 400px;
+}
+
+.photography-track img {
+  flex: 0 0 100%; /* Each image takes 100% of container width */
+  width: 100%;
+  object-fit: cover;
+  scroll-snap-align: center; /* Snap to the center of the image */
+}
+
+/* Hide scrollbar for a cleaner look */
+.carousel: {
+  display: none;
+}
